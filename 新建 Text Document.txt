@@ -1,0 +1,5 @@
+1.我第一次创建parent时用了gradle，然后我删掉重建改用了maven，但他还是试图同步gradle然后报错
+2.我按你的做删掉.idea的gradle，打开Pom右上角不冒同步gradle了，但同样也没冒maven
+3.侧边栏maven现状，上面正常，下面是有问题的模块（你提出：点击 Maven 面板工具栏左上角的 “+” 号图标。
+在弹出的文件选择框里，找到 xuecheng-plus-parent 目录下的 pom.xml，选中并确认。我照做选完后它竟然跟我装瞎说找不到文件！！）
+4.删除重建，又不识别为spring模块。

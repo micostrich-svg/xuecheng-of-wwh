@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- 聚合工程：只负责把下面的子模块串起来，不写任何依赖 -->
+    <groupId>com.xuecheng</groupId>
+    <artifactId>xuecheng-plus</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>xuecheng-plus</name>
+    <description>学成在线 - 聚合工程</description>
+
+    <modules>
+        <module>xuecheng-plus-parent</module>
+        <module>xuecheng-plus-base</module>
+        <module>xuecheng-plus-content</module>
+    </modules>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    </properties>
+
+</project>
